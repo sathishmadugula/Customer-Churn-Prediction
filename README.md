@@ -57,6 +57,39 @@ The training dataset contains the churn target. The holdout dataset does not con
 7. Threshold Optimization
 8. Model Saving and Deployment
 
+
+## 🏗️ System Architecture
+
+```mermaid
+flowchart TD
+    A["📂 Cell2Cell Dataset<br/>51,047 Training Records"] --> B["🧹 Data Cleaning & EDA"]
+    B --> C["⚙️ Data Preprocessing<br/>Missing Value Imputation"]
+    C --> D["🤖 CatBoost Model Training"]
+    D --> E["📊 Model Evaluation<br/>5-Fold Cross Validation"]
+    E --> F["🎯 Threshold Optimization<br/>Selected Threshold: 0.25"]
+    F --> G["💾 Model Bundle<br/>Saved Model + Preprocessing"]
+    G --> H["🌐 Streamlit Web Application"]
+
+    H --> I["👤 Single Customer Prediction"]
+    H --> J["📁 Batch CSV Prediction"]
+
+    I --> K["📈 Churn Probability & Risk Level"]
+    J --> L["📥 Predictions CSV Download"]
+
+    classDef data fill:#E8F1FF,stroke:#2563EB,color:#17365D,stroke-width:2px
+    classDef process fill:#E9F7EF,stroke:#16A34A,color:#14532D,stroke-width:2px
+    classDef model fill:#F3E8FF,stroke:#9333EA,color:#581C87,stroke-width:2px
+    classDef app fill:#FFF4E5,stroke:#EA580C,color:#9A3412,stroke-width:2px
+    classDef output fill:#E0F2FE,stroke:#0284C7,color:#075985,stroke-width:2px
+
+    class A data
+    class B,C process
+    class D,E,F,G model
+    class H app
+    class I,J,K,L output
+```
+
+
 ## 🤖 Machine Learning Model
 
 **Final Model: CatBoost Classifier**
