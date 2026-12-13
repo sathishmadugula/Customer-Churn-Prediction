@@ -127,7 +127,7 @@ These are validation results, not holdout accuracy. The holdout dataset does not
 
 **Batch Prediction Results**
 
-![Batch Results](screenshots/batch_prediction_results.png)
+![Batch Results](screenshots/batch_prediction_result.png)
 
 ## 🛠️ Technology Stack
 
