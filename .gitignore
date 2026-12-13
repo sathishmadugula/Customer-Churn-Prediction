@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+.DS_Store
+
+data/cell2celltrain.csv
+data/cell2cellholdout.csv
+data/holdout_cleaned.csv
+data/holdout_predictions.csv
+
+models/final_catboost_model.pkl
+models/final_num_imputer.pkl
+models/churn_prediction_model.pkl
