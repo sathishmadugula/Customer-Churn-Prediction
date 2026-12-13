@@ -114,21 +114,20 @@ These are validation results, not holdout accuracy. The holdout dataset does not
 
 **Customer Input**
 
-![Single Customer Input](single_customer_input.png.png)
-
+![Single Customer Input](screenshots/single_customer_input.png)
 **Prediction Output**
 
-![Single Customer Output](single_customer_output.png.png)
+![Single Customer Output](screenshots/single_customer_output.png)
 
 ### 2. Batch Customer Prediction
 
 **CSV Upload**
 
-![Batch Upload](batch_upload.png.png)
+![Batch Upload](screenshots/batch_upload.png)
 
 **Batch Prediction Results**
 
-![Batch Results](batch_prediction_result.png.png)
+![Batch Results](screenshots/batch_prediction_results.png)
 
 ## 🛠️ Technology Stack
 
