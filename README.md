@@ -114,21 +114,21 @@ These are validation results, not holdout accuracy. The holdout dataset does not
 
 **Customer Input**
 
-![Single Customer Input](screenshots/single_customer_input.png)
+![Single Customer Input](single_customer_input.png.png)
 
 **Prediction Output**
 
-![Single Customer Output](screenshots/single_customer_output.png)
+![Single Customer Output](single_customer_output.png.png)
 
 ### 2. Batch Customer Prediction
 
 **CSV Upload**
 
-![Batch Upload](screenshots/batch_upload.png)
+![Batch Upload](batch_upload.png.png)
 
 **Batch Prediction Results**
 
-![Batch Results](screenshots/batch_prediction_results.png)
+![Batch Results](batch_prediction_result.png.png)
 
 ## 🛠️ Technology Stack
 
@@ -147,8 +147,8 @@ These are validation results, not holdout accuracy. The holdout dataset does not
 Customer-Churn-Prediction/
 │
 ├── app.py
-├── requirements.txt
 ├── README.md
+├── requirements.txt
 ├── .gitignore
 │
 ├── data/
@@ -157,11 +157,17 @@ Customer-Churn-Prediction/
 ├── models/
 │   └── churn_model_bundle.pkl
 │
-└── notebooks/
-    ├── data_cleaning.ipynb
-    ├── data_understanding.ipynb
-    ├── exploratory_data_analysis.ipynb
-    └── model_building.ipynb
+├── notebooks/
+│   ├── data_cleaning.ipynb
+│   ├── data_understanding.ipynb
+│   ├── exploratory_data_analysis.ipynb
+│   └── model_building.ipynb
+│
+└── screenshots/
+    ├── single_customer_input.png
+    ├── single_customer_output.png
+    ├── batch_upload.png
+    └── batch_prediction_results.png
 ```
 
 ## 💻 Installation and Setup
@@ -207,7 +213,7 @@ streamlit run app.py
 - The model does not guarantee 100% correct predictions.
 - Validation performance indicates moderate discrimination and room for improvement.
 - The holdout dataset has no ground-truth churn labels, so independent holdout performance cannot be calculated.
-- Risk categories and business recommendations are application-level guidance, not guaranteed business outcomes.
+- Risk categories (Low, Medium, High) are application-level indicators based on predefined probability thresholds and are not independently validated.
 
 ## 🔮 Future Improvements
 
